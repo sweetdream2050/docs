@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宠物精灵 Pet Spirit · 隐私权政策</title>
+<style>
+  :root { --violet:#6c5ce7; --deep:#4a3fb0; --soft:#eeeaff; --ink:#1e1b33; --muted:#6b6a86; --line:#e7e3f6; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#f8f7ff; color:var(--ink); font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; line-height:1.8; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 28px 72px; }
+  .eyebrow { font-size:11.5px; letter-spacing:2.4px; text-transform:uppercase; color:var(--violet); }
+  h1 { margin:10px 0 6px; font-size:30px; letter-spacing:-.4px; }
+  .meta { font-size:12.5px; color:var(--muted); margin-bottom:26px; }
+  .lead { background:linear-gradient(140deg,#ffffff,#f3efff); border:1px solid var(--line); border-radius:14px; padding:16px 20px; font-size:14px; margin-bottom:28px; }
+  h2 { margin:30px 0 10px; font-size:17px; }
+  p, li { font-size:13.5px; color:#4b4968; }
+  table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; margin:12px 0 6px; }
+  th,td { text-align:left; padding:9px 13px; font-size:12.5px; border-bottom:1px solid var(--line); }
+  th { background:#fbfaff; color:var(--muted); font-weight:600; }
+  tr:last-child td { border-bottom:0; }
+  code { background:var(--soft); color:var(--deep); border-radius:5px; padding:1px 6px; font-size:12px; }
+  .warn { border-left:3px solid #f2b23e; background:#fffaef; padding:10px 16px; border-radius:0 10px 10px 0; font-size:13px; }
+  footer { margin-top:36px; padding-top:18px; border-top:1px solid var(--line); font-size:12px; color:var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Privacy Policy</div>
+  <h1>宠物精灵 · 隐私权政策</h1>
+  <div class="meta">生效日期：2026-12-03 ｜ 适用版本：0.3.6.1 ｜ 开发者：Terence Tang</div>
+
+  <div class="lead"><b>一句话：</b>本扩展不收集、不上传、不共享任何用户数据，不发起任何网络请求。所有成长数据只保存在你自己的浏览器本地。</div>
+
+  <h2>一、收集了哪些数据</h2>
+  <p>没有。具体到类别：</p>
+  <table>
+    <thead><tr><th>数据类别</th><th>是否收集</th></tr></thead>
+    <tbody>
+      <tr><td>身份信息（姓名、邮箱、账号）</td><td>否</td></tr>
+      <tr><td>健康信息</td><td>否</td></tr>
+      <tr><td>财务与支付信息</td><td>否</td></tr>
+      <tr><td>身份验证信息</td><td>否</td></tr>
+      <tr><td>个人通讯（邮件、消息）</td><td>否</td></tr>
+      <tr><td>位置信息</td><td>否</td></tr>
+      <tr><td>网页浏览历史、标签页、网址</td><td>否</td></tr>
+      <tr><td>用户活动（点击、鼠标轨迹）</td><td>否</td></tr>
+      <tr><td>网页内容（文本、表单、Cookie）</td><td>否</td></tr>
+    </tbody>
+  </table>
+
+  <h2>二、本地存储了什么</h2>
+  <p>扩展只使用 <code>chrome.storage.local</code>，写入四个本地键：</p>
+  <ul>
+    <li><code>pet:state</code>：物种、品种、稀有度、饱腹、心情、亲密值、形态阶段、寿命、孵化进度、健康风险、病情档位、死亡时间与死因、上次结算/照顾时间、今日互动次数、浮层位置。</li>
+    <li><code>pet:settings</code>：网页显示开关、尺寸、主题、语言、安静模式。</li>
+    <li><code>pet:profile</code>：剩余星愿、星愿恢复时间、累计领养与归位次数。</li>
+    <li><code>pet:dex</code>：已点亮品种卡片的 id、稀有度、首次与最近获得时间。</li>
+  </ul>
+  <p>这些数据不会离开这台电脑，不会同步到任何服务器，也没有云备份。</p>
+
+  <h2>三、权限用途</h2>
+  <table>
+    <thead><tr><th>权限</th><th>用途</th><th>不做什么</th></tr></thead>
+    <tbody>
+      <tr><td><code>storage</code></td><td>保存上述四个本地键</td><td>不上传，不读其他数据的存储</td></tr>
+      <tr><td><code>alarms</code></td><td>空闲时每分钟结算数值，保证成长不停摆</td><td>不用于定时弹窗或营销推送</td></tr>
+      <tr><td>内容脚本 <code>http/https</code></td><td>在页面右下角绘制宠物浮层</td><td>不读取或修改网页内容，不注入广告</td></tr>
+    </tbody>
+  </table>
+  <p>扩展没有申请 <code>notifications</code>、<code>tabs</code>、<code>idle</code>、<code>history</code>、<code>webRequest</code>、<code>unlimitedStorage</code> 等权限。</p>
+
+  <h2>四、第三方</h2>
+  <ul>
+    <li>不接入任何统计 SDK（如 Google Analytics、友盟等）。</li>
+    <li>不接入任何广告或联盟。</li>
+    <li>不调用任何远程接口，代码与素材全部打包在扩展内。</li>
+  </ul>
+
+  <h2>五、儿童</h2>
+  <p>本扩展不面向 13 岁以下儿童设计，不收集任何年龄信息，产品中不存在付费、抽卡、社交或广告内容。</p>
+
+  <h2>六、数据删除</h2>
+  <p>打开 <code>chrome://extensions</code> 移除「宠物精灵」，本地数据随扩展一并删除，没有残留、没有备份。也可在弹窗中点「更换宠物」重新领养（图鉴保留），或「恢复默认设置」重置设置。</p>
+
+  <h2>七、政策变更</h2>
+  <p>若未来版本增加任何需要联网或采集数据的功能，本政策会在发布前更新，并在扩展更新说明中写明变更点。当前版本（0.3.6.1）不存在此类功能。</p>
+
+  <h2>八、联系方式</h2>
+  <p>联系邮箱：<a href="mailto:mengjun2050@gmail.com">mengjun2050@gmail.com</a></p>
+
+  <footer>宠物精灵 Pet Spirit · 版本 0.3.6.1 · 2026-12-03</footer>
+</div>
+</body>
+</html>
+
+
+
+
