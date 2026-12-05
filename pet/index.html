@@ -143,6 +143,8 @@
   .step { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
   .step .n { width: 22px; height: 22px; border-radius: 50%; background: var(--violet); color: #fff; display: grid; place-items: center; font-size: 11px; margin-bottom: 10px; }
   .step p { margin: 0; font-size: 13px; color: var(--muted); }
+  .step a { color: var(--violet-deep); }
+  .version-note { margin: 8px 0 0; font-size: 11.5px; color: rgba(255, 255, 255, .62); }
 
   details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin-bottom: 8px; }
   details summary { cursor: pointer; font-size: 13px; font-weight: 600; }
@@ -226,7 +228,7 @@
   <section id="core">
     <div class="sec-head">
       <div class="sec-eyebrow">Core</div>
-      <h2>它替你解决什么</h2>
+      <h2>它能陪你做什么</h2>
       <p>不是又一个待办工具，而是一个"每次打开浏览器都有点变化"的小东西。</p>
     </div>
     <div class="cards">
@@ -516,7 +518,7 @@
       <h2>三步上手</h2>
     </div>
     <div class="steps">
-      <div class="step"><div class="n">1</div><p>从 Chrome 应用商店安装，工具栏出现图标。</p></div>
+      <div class="step"><div class="n">1</div><p>从 <a href="https://chromewebstore.google.com/detail/bpilihkchoifkmgdcdmhklbcfbdoioif" target="_blank" rel="noopener">Chrome 应用商店</a> 安装，工具栏出现图标。</p></div>
       <div class="step"><div class="n">2</div><p>任意网页刷新一次，右下角出现宠物。</p></div>
       <div class="step"><div class="n">3</div><p>摸两下、喂一颗，最快 12 小时就能看它破壳。</p></div>
     </div>
@@ -533,6 +535,7 @@
     <details><summary>为什么抚摸要等 20 秒？</summary><p>防止连点刷亲密。冷却结束后按钮会自己恢复，并显示剩余秒数。</p></details>
     <details><summary>会主动弹通知提醒我喂它吗？</summary><p>不会弹系统通知。工具栏角标会在饿、生病或可进化时显示 <b>✚</b> / <b>✝</b> / <b>↑</b>，不打断你。</p></details>
     <details><summary>有没有内购、金币、付费抽卡？</summary><p>没有。扩展内没有付费点，品种免费随机揭晓，概率公开；稀有度只换外观与专属台词，数值完全一样。页面上的“支持开发”是自愿打赏，不解锁任何功能。</p></details>
+    <details><summary>发现问题怎么反馈？</summary><p>发邮件到 <a href="mailto:mengjun2050@gmail.com">mengjun2050@gmail.com</a>，附上 Chrome 版本、扩展版本和复现步骤即可。</p></details>
   </section>
 
   <section id="support">
@@ -540,7 +543,7 @@
       <div>
         <div class="sec-eyebrow">Support</div>
         <h2>支持开发</h2>
-        <p>如果宠物精灵陪你度过了一点浏览器时光，可以随缘请我喝杯咖啡。打赏用于美术、测试和 Chrome 商店维护，不解锁额外功能。</p>
+        <p>如果宠物精灵陪你度过了一点浏览器时光，可以随缘请我喝杯咖啡。打赏用于美术、测试和后续版本维护，不解锁额外功能。</p>
         <p class="support-note">扩展内没有任何付费点；打赏完全自愿，不影响领养、成长和全部玩法。</p>
       </div>
       <div class="support-actions">
@@ -552,8 +555,8 @@
 
   <section>
     <div class="sec-head">
-      <div class="sec-eyebrow">Store assets</div>
-      <h2>商店素材</h2>
+      <div class="sec-eyebrow">Media</div>
+      <h2>宣传图</h2>
     </div>
     <div class="promo">
       <img src="assets/store/promo-1400x560.png" alt="Marquee 横幅">
@@ -564,6 +567,7 @@
     <div>
       <h3>宠物精灵 · 在网页角落领养一只宠物</h3>
       <p>Chrome 116+ ｜ 中英双语 ｜ 完全本地</p>
+      <p class="version-note">页面按 1.0.1 整理；商店实际版本以 Chrome 应用商店为准。</p>
     </div>
     <a class="btn" href="https://chromewebstore.google.com/detail/bpilihkchoifkmgdcdmhklbcfbdoioif" target="_blank" rel="noopener">前往商店</a>
   </div>
